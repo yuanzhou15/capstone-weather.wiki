@@ -18,7 +18,7 @@ Welcome to the capstone-weather wiki!
 * Putting radar data on hold
 * Understand the different channels of the satellite
 
-## Presentation take-away (for people who had class) :
+## Presentation take-away (_for people who left early for class_) :
 * Look into a satellite called VIIRS from Noaa, data from weather stations, 
 * Working with Noaa is more challenging with Nasa
 * MODIS (from NASA) gives us polar data with is not as useful since we only get 2 images per day. 
