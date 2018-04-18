@@ -17,4 +17,11 @@ Welcome to the capstone-weather wiki!
 ## Meeting 3 (April 12, 2018)
 * Putting radar data on hold
 * Understand the different channels of the satellite
-* 
+
+## Presentation take-away (for people who had class) :
+* Look into a satellite called VIIRS from Noaa, data from weather stations, 
+* Working with Noaa is more challenging with Nasa
+* MODIS (from NASA) gives us polar data with is not as useful since we only get 2 images per day. 
+* We should focus on Goes13 since it has alot of frequent data.
+* Other toy problem could be to predict how one band's image would look like from another band, a classifier that tells weather there is actual precipitation or not at a actual place. 
+* There are cargo ships that have weather machines on them that give you data like temperature. This could be a interesting data to use and see whether it helps us. 
