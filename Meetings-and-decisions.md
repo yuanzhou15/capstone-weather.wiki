@@ -25,3 +25,7 @@ Welcome to the capstone-weather wiki!
 * We should focus on Goes13 since it has alot of frequent data.
 * Other toy problem could be to predict how one band's image would look like from another band, a classifier that tells weather there is actual precipitation or not at a actual place. 
 * There are cargo ships that have weather machines on them that give you data like temperature. This could be a interesting data to use and see whether it helps us. 
+
+## Meeting 4 (April 26, 2018)
+* Model data was shared
+* Discussed and separated tasks to do over weekend 
