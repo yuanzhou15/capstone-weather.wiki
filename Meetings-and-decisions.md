@@ -28,4 +28,5 @@ Welcome to the capstone-weather wiki!
 
 ## Meeting 4 (April 26, 2018)
 * Model data was shared
-* Discussed and separated tasks to do over weekend 
+* Discussed and separated tasks to do over weekend
+* Reminded each other to update issues 
