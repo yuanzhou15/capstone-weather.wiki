@@ -5,7 +5,7 @@ Here's a great tutorial on how to install multiple python/anaconda versions:
 [Managing Python](https://conda.io/docs/user-guide/tasks/manage-python.html)
 
 ## Libraries and Tools:
-- Python
+- Python2
 - Anaconda
 - Tensorflow-gpu 1.4.0 or 1.4.1  (requires Windows, and CUDA-enabled GPU, and Python 3.5+)
 - netCDF4
