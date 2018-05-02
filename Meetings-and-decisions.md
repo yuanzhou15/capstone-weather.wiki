@@ -16,7 +16,8 @@ Welcome to the capstone-weather wiki!
 
 ## Meeting 3 (April 12, 2018)
 * Putting radar data on hold
-* Understand the different channels of the satellite
+* Understand the different channels of the satellite. A synopsis on the bands is present at
+http://cimss.ssec.wisc.edu/goes/webapps/bandapp/GOES_Imager_Spectral_Bands_overview.pdf
 
 ## Presentation take-away (_for people who left early for class_) :
 * Look into a satellite called VIIRS from Noaa, data from weather stations, 
