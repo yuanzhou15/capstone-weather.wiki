@@ -1,3 +1,4 @@
 Powerpoint for day 4/11: <br/> https://docs.google.com/presentation/d/13xNuAziUJuBMgR_9_LBYXZLb-CQIuV8wOf631gQkmzI/edit#slide=id.p <br/> 
 Powerpoint for day 4/18: <br/> https://docs.google.com/presentation/d/1GVy1INc8whSEyk5Z8yO3QpkD88e5jb-bi2XnJihfld4/edit#slide=id.p <br/>
 Powerpoint for day 4/25: <br/> https://docs.google.com/presentation/d/1kiwW7xdD_tllcH7NudIBD9S2Cvo7Z_HFi6g8MCbRDB0/edit?usp=sharing <br/>
+Powerpoint for day 5/2: <br/> https://docs.google.com/presentation/d/1pH9tmcay95PwldnOBiwyOhRilXOAT48joVjh9QWEBIE/edit?usp=sharing <br/>
