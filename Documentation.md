@@ -7,7 +7,7 @@ Here's a great tutorial on how to install multiple python/anaconda versions:
 ## Libraries and Tools:
 - Python2
 - Anaconda
-- Tensorflow-gpu 1.4.0 or 1.4.1  (requires Windows, and CUDA-enabled GPU, and Python 3.5+)
+- Tensorflow-gpu 1.4.0 or 1.4.1  (requires CUDA-enabled GPU and Python 3.5+)
 - netCDF4
 - gmaps
 
@@ -51,3 +51,12 @@ import os, sys
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src import wdata
 ```
+
+# Running pix2pix
+Assuming you have tensorflow installed:
+1- create the directory structure that will host the input and output of pix2pix
+2- extract A and B images from our datasets. sample code here
+3- run preprocessing script
+4- run training script
+5- run testing script to see how unseen data perform
+6- (optional) run tesnorboard on train_out for helpful statistics and visualizations
