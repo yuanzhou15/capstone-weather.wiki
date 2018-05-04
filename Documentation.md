@@ -53,10 +53,10 @@ from src import wdata
 ```
 
 # Running pix2pix
-Assuming you have tensorflow installed:
-1- create the directory structure that will host the input and output of pix2pix
-2- extract A and B images from our datasets. sample code here
-3- run preprocessing script
-4- run training script
-5- run testing script to see how unseen data perform
-6- (optional) run tesnorboard on train_out for helpful statistics and visualizations
+Assuming you have tensorflow installed:  
+1. create the directory structure that will host the input and output of pix2pix  
+2. extract A and B images from our datasets. sample code here  
+3. run preprocessing script  
+4. run training script  
+5. run testing script to see how unseen data perform  
+6. (optional) run tesnorboard on train_out for helpful statistics and visualizations  
