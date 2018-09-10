@@ -4,9 +4,9 @@ Used: 300GB/2TB (so far)
 
 ## HDD Folders
 
-/data-weather
-|
-|----correlate (14.1GB) contains radar and satellite data from 1800-2300 UTC
+The folders stored in the HDD are labeled as follows:
+
+    /correlate (14.1GB) contains radar and satellite data from 1800-2300 UTC
 
         /raddata (95.9MB) entire 2017
 
