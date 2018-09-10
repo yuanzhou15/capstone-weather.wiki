@@ -1,2 +1,27 @@
-Datasets:
+Currently, all of our data is being stored on a 2TB portable HDD.
+Used: 300GB/2TB
+# HDD Folders
+/data-weather
+    /correlate (14.1GB) contains radar and satellite data from 1800-2300 UTC
+        /raddata (95.9MB) entire 2017
+        /satdata (14GB) entire 2017 no band_01
+    /feature (357MB) contains features extracted from the moddata folder 1800-2300 UTC in ".npy" format
+        /relative-humidity-2m (119MB) array (13999,)
+        /total-cloud-cover (119MB) array (13999,)
+        /total-precipitation (119MB) array (13999,)
+        latlons.npy contains a numpy array of size (2, 13999) that corresponds to the latitude and longitude of the feature arrays above, just incase we need it
+    /moddata (86.7GB) 
+        https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/north-american-mesoscale-forecast-system-nam
+        NAM_218_2017 data for the entire North American Region (contains 400+ features in .grb2)
+        BAND: 0 (current measurement 1800 UTC)
+              1 (accumalated +1HR ago) 
+              2 (accumalated +2HR ago)
+              3 (accumalated +3HR ago)
+              6 (accumalated +6HR ago)
+    /raddata (379MB)
+        radar data that has been previously processed and cropped to 31N-41N, 82W-102W by Prof. Brian
+        units are in mm/hr
+    /satdata (198GB)
+        satellite images that have been given to us by Paul
+        BAND: 1 (high resolution image, large files)
 
