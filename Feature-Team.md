@@ -46,6 +46,8 @@ The folders stored in the HDD are labeled as follows:
 
     /satdata (198GB)
 
+        /band1 (158GB) contains only band_01 images
+
         satellite images that have been given to us by Paul
 
         BAND: 1 (high resolution image, large files)
