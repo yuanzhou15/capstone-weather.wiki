@@ -10,6 +10,7 @@ Here's a great tutorial on how to install multiple python/anaconda versions:
 - Tensorflow-gpu 1.4.0 or 1.4.1  (requires CUDA-enabled GPU and Python 3.5+)
 - netCDF4
 - gmaps
+- pygrib
 
 ## Working with the data:
 The main interface for working with the datasets (Radar, Satellite, etc..)
