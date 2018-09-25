@@ -41,7 +41,9 @@ The folders stored in the HDD are labeled as follows:
         /modnpy this folder contains all the extracted and cropped features of /modgrb  
             Each folder should contain .npy files which can be load using np.load("filename.npy")  
             Once loaded an array of size (3,13998) should be returned.  
-            The first element data[0] is the data. data[1] is the latitude. data[2] is the longitude.  
+            The first element data[0] is the data.  
+            data[1] is the latitude.  
+            data[2] is the longitude.  
             /precipitation-convection  
             /precipitation-total  
             /radar-reflectivity  
