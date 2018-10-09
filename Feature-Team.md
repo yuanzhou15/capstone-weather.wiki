@@ -1,6 +1,6 @@
 # Currently, all of our data is being stored portably on a 2TB HDD and on a remote computer at CCNY.
 
-Used: 731GB/2TB (as of 9/18/2018)
+Used: 731GB/2TB
 
 ## HDD Folders
 
