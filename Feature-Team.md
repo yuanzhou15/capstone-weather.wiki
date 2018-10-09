@@ -28,7 +28,8 @@ Important: import numpy as np
 The little bit of code above summarizes the extent of how to read in the ".dat" radar files.  
 Using numpy and the data dimensions given to us by Brian, it was possible to reshape the 1D  
 array of 24,321 elements into a 2D array of 126 rows and 201 cols. Once the data is in the  
-correct shape, playing with it was easy.  
+correct shape, playing with it was easy. The value at each point represented the amount of  
+rainfall in mm/hr that was accumulated over the last hour (previous file).  
 
 The folders stored in the HDD are labeled as follows:
 
