@@ -49,11 +49,25 @@ band_1 = Shortwave window - Low cloud/fog, fire detection, winds, etc.
 band_2 = Water vapor - Upper-level water vapor, winds, etc  
 band_3 = Longwave window - Surface or cloud-top temperature, precipitation, etc.  
 band_5 = NA  
-band_6 = CO2 band - CO2 band: Cloud detection, etc.  
+band_6 = CO2 band: Cloud detection, etc.  
 
 Each band comes in slightly different 2D array sizes but they are all over the same "slightly"  
 bigger domain than what was decided on. Since, the size of the band_0 images are huge, we have  
 opted to not use it for model training anytime soon.  
+
+Important:  
+from netCDF4 import Dataset
+nc = Dataset(filepath, 'r') # "opening" the satellite data file  
+data = nc.variables['data'][0][:] # extracting the data we want from the file  
+lat = nc.variables['lat'][:] # extracting the lat we want from the file  
+lon = nc.variables['lon'][:] # extracting the lon we want from the file  
+nc.close() # closing the file after opening using it
+
+Now we can easily open up any ".nc" file we want using netCDF4's -Dataset library. Taking a quick  
+look at the code, we can see that we are able to extract the data, lat, and lon, arrays of the  
+file by using keywords in the raw .nc file format. The lat and lon arrays are needed since we  
+need to do some slight pre-processing and cropping so that the images lie somewhere between  
+31N-41N and 102W-82W. (similar to the radar images)  
 
 The folders stored in the HDD are labeled as follows:
 
