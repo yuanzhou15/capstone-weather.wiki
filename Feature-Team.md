@@ -20,10 +20,11 @@ The name of the files contained the month, day, and hour information of the file
 I re-wrote the filenames to be "rad.yyyymmddhh.dat" for format consistency with the other  
 data resources.  
 
-Important: import numpy as np  
-           dims = (126,201)  
-           data = np.fromfile(path+filename,dtype='int16',count=-1,sep='')  
-           data = np.reshape(data,dims)  
+Important:  
+import numpy as np  
+dims = (126,201)  
+data = np.fromfile(path+filename,dtype='int16',count=-1,sep='')  
+data = np.reshape(data,dims)  
 
 The little bit of code above summarizes the extent of how to read in the ".dat" radar files.  
 Using numpy and the data dimensions given to us by Brian, it was possible to reshape the 1D  
