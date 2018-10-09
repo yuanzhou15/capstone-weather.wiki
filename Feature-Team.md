@@ -1,10 +1,39 @@
-# Currently, all of our data is being stored portably on a 2TB HDD and on a remote computer at CCNY.
+# Currently, all of our data is being stored port-ably on a 2TB HDD and on a remote computer at CCNY.
 
 Used: 731GB/2TB
 
-## HDD Folders
+## Quick Overview
+
+Our project consists of gathering a lot of raw data over a south-east region of the United States.  
+Using resources available to us like Brian (Radar), Paul (Satellite), and NOAA-NAMANL, this team  
+came together and decided that there was no possible way to work with multiple years of hourly data.  
+So, it was decided early on that only hourly data from the year 2017 was going to be gathered.  
+
+## Getting the data
+
+Brian was kind enough to give us the data processed and cropped to 31N-41N and 102W-82W.  
+This "radar" data, as it will be called from now on, was given to us as ".dat" files.  
+A nice python script in the readme.txt on how to read the data in was also given to us.  
+The name of the files contained the month, day, and hour information of the file but  
+I re-wrote the filenames to be "rad.yyyymmddhh.dat" for format consistency with the other  
+data resources.  
+
+Important: 
 
 The folders stored in the HDD are labeled as follows:
+
+    /corr (544GB) a lot of code testing was used here before being approved to the final folder  
+    /final (22GB) currently only contains final images for 0000, 0600, 1200, and 1800 hours  
+                  correlating sat, rad, and mod data.  
+    /satdata (198GB) contains all of the satellite data given to us by Paul.  
+    /raddata (379MB) contains all of the radar data given to us by Brian.  
+    /moddata (509GB) contains all of the model data obtained from the NOAA-NAMANL data set.  
+
+
+    
+
+
+    
 
     /correlate (14.1GB) contains radar and satellite data from 1800-2300 UTC
 
