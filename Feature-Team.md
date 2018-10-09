@@ -6,8 +6,8 @@ Used: 731GB/2TB
 
 Our project consists of gathering a lot of raw data over a south-east region of the United States.  
 Using resources available to us like Brian (Radar), Paul (Satellite), and NOAA-NAMANL, this team  
-came together and decided that there was no possible way to work with multiple years of hourly data.  
-So, it was decided early on that only hourly data from the year 2017 was going to be gathered.  
+came together and decided that there was no possible way to work with multiple years of hourly  
+data. So, it was decided early on that only hourly data from the year 2017 was going to be gathered.  
 
 ## Getting the data
 
