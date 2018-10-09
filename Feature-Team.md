@@ -11,6 +11,8 @@ data. So, it was decided early on that only hourly data from the year 2017 was g
 
 ## Getting the data
 
+### Radar
+
 Brian was kind enough to give us the data processed and cropped to 31N-41N and 102W-82W.  
 This "radar" data, as it will be called from now on, was given to us as ".dat" files.  
 A nice python script in the readme.txt on how to read the data in was also given to us.  
@@ -18,7 +20,15 @@ The name of the files contained the month, day, and hour information of the file
 I re-wrote the filenames to be "rad.yyyymmddhh.dat" for format consistency with the other  
 data resources.  
 
-Important: 
+Important: import numpy as np  
+           dims = (126,201)  
+           data = np.fromfile(path+filename,dtype='int16',count=-1,sep='')  
+           data = np.reshape(data,dims)  
+
+The little bit of code above summarizes the extent of how to read in the ".dat" radar files.  
+Using numpy and the data dimensions given to us by Brian, it was possible to reshape the 1D  
+array of 24,321 elements into a 2D array of 126 rows and 201 cols. Once the data is in the  
+correct shape, playing with it was easy.  
 
 The folders stored in the HDD are labeled as follows:
 
