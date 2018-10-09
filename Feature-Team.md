@@ -82,11 +82,19 @@ be installed to deal with it. It was "pygrib".
 
 Important:  
 the size of the data arrays for every feature of every file came in as (614, 428).  
-Corner ---lat------lon------
+Corner lat lon  
 (1,1)     12.190N, 133.459W  
 (1,428)	  54.564N, 152.878W  
 (614,428) 57.328N, 49.420W  
 (614,1)	  14.342N, 65.127W  
+
+Similar to the satellite images, the data came in way bigger than expected (entire NA).  
+Each .grb file for every hour of the entire year of 2017 contained 20ish features at  
+multiple elavations. Basically everyfile was actually an array of size (400+,614,428).  
+Where the first dimension was a seperate feature. Some features included: Soil Temperature,  
+Temperature at various altitudes, Relative Humidity, Specific Humidity, Lightning, Snow.  
+This meant that a ton of pre-processing had to be done and we were way over the limit of  
+possible features.  
 
 The folders stored in the HDD are labeled as follows:
 
