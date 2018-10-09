@@ -73,11 +73,12 @@ need to do some slight pre-processing and cropping so that the images lie somewh
 
 The model data that was used during this project came from:  
 https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/north-american-mesoscale-forecast-system-nam  
-It came from the 2017 NAM Analyses set (NAM-ANL). After submitting a ticket in for the data and the  
-specified range and frequency of the files(hourly), NOAA responded with an email that contained a link to the  
-download. 500GB+? hold up... what!? The link had an expiration date (1 week later) and a 2TB HDD had to be bought  
-to store all the data in a local place. The files came in ".grb2" and ".grb" file types. This meant that a  
-special python package had to be installed to deal with it. It was "pygrib".  
+It came from the 2017 NAM Analyses set (NAM-ANL). After submitting a ticket in for the data and  
+the specified range and frequency of the files(hourly), NOAA responded with an email that  
+contained a link to the download. 500GB+? hold up... what!? The link had an expiration date  
+(1 week later) and a 2TB HDD had to be bought to store all the data in a local place. The  
+files came in ".grb2" and ".grb" file types. This meant that a special python package had to  
+be installed to deal with it. It was "pygrib".  
 
 Important:  
 the size of the data arrays for every feature of every file came in as (614, 428).  
