@@ -69,6 +69,24 @@ file by using keywords in the raw .nc file format. The lat and lon arrays are ne
 need to do some slight pre-processing and cropping so that the images lie somewhere between  
 31N-41N and 102W-82W. (similar to the radar images)  
 
+### Model Data
+
+The model data that was used during this project came from:  
+https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/north-american-mesoscale-forecast-system-nam  
+It came from the 2017 NAM Analyses set (NAM-ANL). After submitting a ticket in for the data and the  
+specified range and frequency of the files(hourly), NOAA responded with an email that contained a link to the  
+download. 500GB+? hold up... what!? The link had an expiration date (1 week later) and a 2TB HDD had to be bought  
+to store all the data in a local place. The files came in ".grb2" and ".grb" file types. This meant that a  
+special python package had to be installed to deal with it. It was "pygrib".  
+
+Important:  
+the size of the data arrays for every feature of every file came in as (614, 428).  
+Corner ---lat------lon------
+(1,1)     12.190N, 133.459W  
+(1,428)	  54.564N, 152.878W  
+(614,428) 57.328N, 49.420W  
+(614,1)	  14.342N, 65.127W  
+
 The folders stored in the HDD are labeled as follows:
 
     /corr (544GB) a lot of code testing was used here before being approved to the final folder  
