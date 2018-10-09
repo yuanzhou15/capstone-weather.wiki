@@ -1,4 +1,5 @@
-# Currently, all of our data is being stored port-ably on a 2TB HDD and on a remote computer at CCNY.
+# All the data is locally stored on a 2TB HDD and only final versions of the files are stored  
+on the WPROJ computer for the "Algorithm Team" to use.  
 
 Used: 731GB/2TB
 
