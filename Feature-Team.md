@@ -8,6 +8,7 @@ Our project consists of gathering a lot of raw data over a south-east region of 
 Using resources available to us like Brian (Radar), Paul (Satellite), and NOAA-NAMANL, this team  
 came together and decided that there was no possible way to work with multiple years of hourly  
 data. So, it was decided early on that only hourly data from the year 2017 was going to be gathered.  
+As well as, a domain of 31N-41N and 102W-82W gave us a nice relatively flat part of the world.  
 
 ## Getting the data
 
@@ -38,7 +39,21 @@ Paul was kind enough to get us goes13 satellite images for roughly 28N-45N and 1
 This was a bit outside of the desired 31N-41N and 102W-82W domain agreed upon so, some  
 further pre-processing on our part needed to be done. Nevertheless, the data came in as  
 ".nc" files and the original name format included an extra bit of a data: "band_##".  
+What are bands you might ask and why are they relevant? Well- in this particular case  
+it is easier to just view the different bands as different types of "cameras" on the satellite.  
 
+Important:  
+band_0 = A very high resolution RGB image of the slightly bigger domain AKA Visible image.  
+         Cloud cover and surface features during the day, smoke, etc.  
+band_1 = Shortwave window - Low cloud/fog, fire detection, winds, etc.  
+band_2 = Water vapor - Upper-level water vapor, winds, etc  
+band_3 = Longwave window - Surface or cloud-top temperature, precipitation, etc.  
+band_5 = NA  
+band_6 = CO2 band - CO2 band: Cloud detection, etc.  
+
+Each band comes in slightly different 2D array sizes but they are all over the same "slightly"  
+bigger domain than what was decided on. Since, the size of the band_0 images are huge, we have  
+opted to not use it for model training anytime soon.  
 
 The folders stored in the HDD are labeled as follows:
 
