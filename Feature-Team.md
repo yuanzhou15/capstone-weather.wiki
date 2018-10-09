@@ -32,6 +32,14 @@ array of 24,321 elements into a 2D array of 126 rows and 201 cols. Once the data
 correct shape, playing with it was easy. The value at each point represented the amount of  
 rainfall in mm/hr that was accumulated over the last hour (previous file).  
 
+### Satellite
+
+Paul was kind enough to get us goes13 satellite images for roughly 28N-45N and 112W-80W.  
+This was a bit outside of the desired 31N-41N and 102W-82W domain agreed upon so, some  
+further pre-processing on our part needed to be done. Nevertheless, the data came in as  
+".nc" files and the original name format included an extra bit of a data: "band_##".  
+
+
 The folders stored in the HDD are labeled as follows:
 
     /corr (544GB) a lot of code testing was used here before being approved to the final folder  
