@@ -110,8 +110,19 @@ MODEL DATA:
 /data_mod_vis_npy_256x256 (1.7 GB, 7180 files) VISIBILITY NPY.  
 /data_mod_vis_png_256x256 (1.7 GB, 7180 files) VISIBILITY PNG.  
 
-    /final (22GB) currently only contains final images for 0000, 0600, 1200, and 1800 hours  
-                  correlating sat, rad, and mod data.  
+RADAR DATA:  
+
+/data_rad (398 MB, 7857 files) contains the ".nc" files for the radar data.  
+/data_rad_npy_256x256 (1.94 GB, 7857 files) RADAR DATA NPY.  
+/data_rad_png_256x256 (56.1 MB, 7857 files) RADAR DATA PNG.  
+/data_rad_png_256x256_R (221 MB, 31428 files) RADAR DATA ROTATED PNG.  
+/data_rad_raw (213 MB, 10 folders, 20 files) contains all the radar data with sub-folders 2008-2017 filled with ".tar" files.  
+
+SATELLITE DATA:  
+
+/data_sat (119 GB, 6 folders, 9177 files) contains only the satellite data at 00:15 with sub-folders for each band.  
+/data_sat_1_npy_256x256
+
     /satdata (198GB) contains all of the satellite data given to us by Paul.  
     /raddata (379MB) contains all of the radar data given to us by Brian.  
     /moddata (509GB) contains all of the model data obtained from the NOAA-NAMANL data set.  
