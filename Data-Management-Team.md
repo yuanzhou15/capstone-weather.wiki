@@ -101,8 +101,8 @@ The folders stored in the HDD are labeled as follows:
 MODEL DATA:  
 
 /data_mod (508 GB, 7180 files) contains the ".grb" and ".grb2" files for the NAM-ANL model data.  
-/data_mod_mrh_npy_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY NPY. contains the ".npy" files for the NAM-ANL model data. The arrays were resized to 256 by 256 to be consistent with the ".png" image size.  
-/data_mod_mrh_png_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY PNG. contains the ".png" files for the NAM-ANL model data. The arrays were resized to 256 by 256 for pix2pix and vid2vid.  
+/data_mod_mrh_npy_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY NPY.  
+/data_mod_mrh_png_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY PNG.  
 /data_mod_msh_npy_256x256 (1.7 GB, 7180 files) SPECIFIC HUMIDITY NPY.  
 /data_mod_msh_png_256x256 (1.7 GB, 7180 files) SPECIFIC HUMIDITY PNG.  
 /data_mod_tem_npy_256x256 (1.7 GB, 7180 files) SURFACE TEMPERATURE NPY.  
