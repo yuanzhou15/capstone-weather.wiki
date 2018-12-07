@@ -98,7 +98,18 @@ possible features.
 
 The folders stored in the HDD are labeled as follows:
 
-    /corr (544GB) a lot of code testing was used here before being approved to the final folder  
+MODEL DATA:  
+
+/data_mod (508 GB, 7180 files) contains the ".grb" and ".grb2" files for the NAM-ANL model data.  
+/data_mod_mrh_npy_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY NPY. contains the ".npy" files for the NAM-ANL model data. The arrays were resized to 256 by 256 to be consistent with the ".png" image size.  
+/data_mod_mrh_png_256x256 (1.7 GB, 7180 files) RELATIVE HUMIDITY PNG. contains the ".png" files for the NAM-ANL model data. The arrays were resized to 256 by 256 for pix2pix and vid2vid.  
+/data_mod_msh_npy_256x256 (1.7 GB, 7180 files) SPECIFIC HUMIDITY NPY.  
+/data_mod_msh_png_256x256 (1.7 GB, 7180 files) SPECIFIC HUMIDITY PNG.  
+/data_mod_tem_npy_256x256 (1.7 GB, 7180 files) SURFACE TEMPERATURE NPY.  
+/data_mod_tem_png_256x256 (1.7 GB, 7180 files) SURFACE TEMPERATURE PNG.  
+/data_mod_vis_npy_256x256 (1.7 GB, 7180 files) VISIBILITY NPY.  
+/data_mod_vis_png_256x256 (1.7 GB, 7180 files) VISIBILITY PNG.  
+
     /final (22GB) currently only contains final images for 0000, 0600, 1200, and 1800 hours  
                   correlating sat, rad, and mod data.  
     /satdata (198GB) contains all of the satellite data given to us by Paul.  
