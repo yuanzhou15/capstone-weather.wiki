@@ -18,4 +18,21 @@ Powerpoint for day 10/2: <br/>
 https://docs.google.com/presentation/d/1-JOx2FEW2_6gjTps85AqYZhUwlpNCFEgCsU6xeTTadg/edit#slide=id.g4384fd4684_0_15 <br/>
 Powerpoint for day 10/9: <br/>
 https://docs.google.com/presentation/d/1t4uTMIR2s2hLaFcrdOtqa_4cYQ0F7ZKSSHQ-x_6SQ9o/edit#slide=id.p <br/>
-
+Powerpoint for day 10/19: <br/>
+https://docs.google.com/presentation/d/129PYVM4LLXPDaAuc9QsaCE76gBsDpkoObE206rbtzc8/edit#slide=id.g45226abbcf_0_6 <br/>
+Powerpoint for day 10/25: <br/>
+https://docs.google.com/presentation/d/1qZgVNn_vG1HLr85ZLpQfwfs2ufn3CWTrK_ilMSo_1Z4/edit?fbclid=IwAR0KWWB9shWSyHPhnoJBt602neMUYdpevG7CYgh3RnI5V8GKQxibZHpLrl4#slide=id.p <br/>
+Powerpoint for day 10/31: <br/>
+https://docs.google.com/presentation/d/1AHOmbjJCyM9_ijzRzeUAb1FWFPmmCUb9u1fwzYn9GMs/edit?fbclid=IwAR0L7KaLfUJWsoMvUMxn-qhYVipV5fbjWyx20peRhu4xWnBbXi6IsS2Y9Nk#slide=id.p <br/>
+Powerpoint for day 11/6: <br/>
+https://docs.google.com/presentation/d/1IcAvaKS4jUeiohhhL1s37Lh4JxYRBPBS7Xmv0SfcxUc/edit?fbclid=IwAR2v-drwImYmTadCyg5idi3JNhFSLn_-a5QAPP544I2Kj3tfSVyd33EDVBI#slide=id.p <br/>
+Powerpoint for day 11/15: <br/>
+https://docs.google.com/presentation/d/1V2weeYud8w3KBXAcGFkGgKRFs9l1rlBAgv1N2NnaaNM/edit?fbclid=IwAR1qpT2Et73ts2x9sAMsYMEY7KlY-9939v5-Woq3xAgfC4YKyOXvUWL10ik#slide=id.p <br/>
+Powerpoint for day 11/20: <br/>
+https://docs.google.com/presentation/d/161QwAqOlFeRD-CrnH-R0ca8sJww2pJ7N1wkQiHEtVYU/edit?fbclid=IwAR2HYHJ-50I4tiRI3RXkJ6NGm3UnGAVPn5SbS1XvGQXe6C5F764PYmluyOE#slide=id.p <br/>
+Powerpoint for day 11/29: <br/>
+https://docs.google.com/presentation/d/1Im3tYvTK-4RF-3zUs6qE6vMTD7KhA4wj9x6XwkpXNZs/edit?fbclid=IwAR0tHhBE2ptXgdSHlglVsfy5qYOT6260ptAu5p6fpEtKBBoPjG2YyjxdlCY#slide=id.p <br/>
+Powerpoint for day 12/3: <br/>
+https://docs.google.com/presentation/d/12jiNMWwxA3mclYEZFZDFlzRkyoyn6sQ8n24K0_6E7Hg/edit?fbclid=IwAR2siHDDZlSsWrrWo_dqISJOcCWRyiWsNIjnVSanv8czOXInTVZo2l7bWJ0#slide=id.g462d0bd6ed_3_7 <br/>
+Powerpoint for day 12/13: <br/>
+https://docs.google.com/presentation/d/13qzLi8p8K4CwLID3-dhDr9EOqGzbSG8Y81gB_Wq90u0/edit?fbclid=IwAR0EyGngmyIXV250ucTjEEsvS9FrNVNZZjqeyM2o4-SyzfVj3I617eNV2J4#slide=id.p <br/>
